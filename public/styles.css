@@ -1,0 +1,71 @@
+body {
+    background-color: #FFF2EB;
+}
+
+#firstTitle {
+  color: #dd9898;
+  font-family: 'Tangerine', serif;
+  font-size: 65px;
+  /* text-shadow: 4px 4px 4px #aaa; */
+}
+
+.bg-image {
+  /* background-image: url("images/groupofwomen.jpg");
+  background-size: 300px 200px; */
+  background-color: beige;
+}
+
+.contreading {
+    padding-top: 17px;
+}
+
+.carib {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.conReadColor {
+    color: #ad74ba;
+}
+
+.paragraphSpacing {
+    padding-top: 15px;
+}
+
+.forty {
+    margin-top: 30px;
+    color: #dd9898;
+    font-family: 'Tangerine', serif;
+    font-size: 40px;
+}
+
+.btn-color {
+    background-color: #ad74ba;
+    border: none;
+    color: white;
+}
+
+.btn-m {
+    margin-top: 10px;
+}
+
+.btn-color:hover {
+    color: #ad74ba;
+    /* border: none; */
+    background-color: white;
+    border-color: #ad74ba;
+}
+
+.travelReview {
+    font-size: 18px;
+}
+
+.thankyou {
+    font-size: 20px;
+    font-style: italic;
+    color: #ad74ba;
+}
+
+.travelExperience {
+    margin-top: 10px;
+}
